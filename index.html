@@ -1,0 +1,270 @@
+<html>
+<head>
+<title>
+project 1 
+</title>
+<link rel="icon" href="https://upload.wikimedia.org/wikipedia/en/a/a6/Pok%C3%A9mon_Pikachu_art.png">
+</head>
+<style>
+body {
+    text-align: center;
+    background-image: linear-gradient( 109deg,  rgba(160,24,80,1) 11.2%, rgba(201,138,75,1) 81.7% );
+    color: white;
+}
+.heading {
+    background-color: #EBC176;
+    color: white;
+    text-align: left;
+    border: 3px solid white;
+    max-width: 1440px;
+    margin:0 auto; /* Consider max-width and margin: 0 auto; for responsiveness */
+    animation: slideInLeft 1s ease-out forwards; /* Changed animation here */
+    border-radius: 12px;
+    padding: 30px;
+    opacity: 0; /* Start hidden for the slide-in effect */
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+/* Removed @keyframes pulse as it's replaced by slideInLeft for the heading */
+@keyframes slideInLeft {
+    0% {
+        transform: translateX(-100%); /* Start off-screen to the left */
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0); /* End at its original position */
+        opacity: 1;
+    }
+}
+.block {
+    display: block;
+    font-size: larger;
+    text-align: left;
+    background-color: #C48B28;
+    width: fit-content;
+    border: 3px solid white;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    animation: float 3s ease-in-out infinite;
+    padding: 15px 20px;
+    margin: 10px auto; /* <--- KEY CHANGE HERE: added 'auto' */
+}
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+.image-box {
+    background-color: #5A3C0B;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    display: inline-block;
+    margin: 10px;
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+a:visited {
+    color: white;
+}
+.heading a{
+    color: black !important;
+    text-decoration: none;
+}
+
+/* From Uiverse.io by barisdogansutcu */ 
+.btn-white {
+  padding: 5px 10px;
+  border-radius: 50px;
+  cursor: pointer;
+  border: 0;
+  background-color: white;
+  box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-size: 10px;
+  transition: all 0.5s ease;
+  margin: 2px;
+}
+
+.btn-white:hover {
+  letter-spacing: 3px;
+  background-color: hsl(261deg 80% 48%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(93 24 220) 0px 7px 29px 0px;
+}
+
+.btn-white:active {
+  letter-spacing: 3px;
+  background-color: hsl(261deg 80% 48%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(93 24 220) 0px 0px 0px 0px;
+  transform: translateY(10px);
+  transition: 100ms;
+}
+
+
+
+/* Utility classes */
+.center {
+    text-align: center;
+}
+
+.heading h1 {
+    text-align: center;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* From Uiverse.io by suleymanlaarabidev */
+.flip-card {
+  width: 190px;
+  height: 254px;
+  background: rgb(103, 225, 255);
+  transition: all 0.4s;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px 5px  rgba(0, 0, 0, 0.705);
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.flip-card:hover {
+  border-radius: 15px;
+  cursor: pointer;
+  transform: scale(1.2);
+  box-shadow: 0px 0px 10px 5px  rgba(0, 0, 0, 0.705);
+  background: rgb(103, 151, 255);
+}
+
+.first-content {
+  height: 100%;
+  width: 100%;
+  transition: all 0.4s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 1;
+  border-radius: 15px;
+}
+
+.flip-card:hover .first-content {
+  height: 0px;
+  opacity: 0;
+}
+
+.second-content {
+  height: 0%;
+  width: 100%;
+  opacity: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+  transition: all 0.4s;
+  font-size: 0px;
+  transform: rotate(90deg) scale(-1);
+}
+
+.flip-card:hover .second-content {
+  opacity: 1;
+  height: 100%;
+  font-size: 1.8rem;
+  transform: rotate(0deg);
+}
+
+
+/* From Uiverse.io by adamgiebl */
+.card {
+  width: 285px;
+  height: 381px;
+  border-radius: 20px;
+  padding: 5px;
+  box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+  background-image: linear-gradient(144deg,#AF40FF, #5B42F3 50%,#00DDEB);
+  margin: 0 auto;
+}
+
+.card__content {
+  background: rgb(5, 6, 45) url('https://www.nicepng.com/png/detail/53-539283_zinedine-zidane-zinedine-zidane-france-png.png') no-repeat center center;
+  background-size: cover;
+  border-radius: 17px;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  align-content: center;
+}
+
+    </style>
+    <body>
+<div class="heading">
+<h1> <strong><u>PROJECT ONE!</u></strong> </h1>
+<a class="btn-white" href="https://www.youtube.com" target="_blank" rel="noopener" role="button">YOUTUBE!</a>
+<a class="btn-white" href="https://www.meshy.ai/discover" target="_blank" rel="noopener" role="button">MESHY.AI !</a>
+<a class="btn-white" href="https://grok.com/" target="_blank" rel="noopener" role="button">GROK.AI!</a>
+<a class="btn-white" href="https://chatgpt.com/" target="_blank" rel="noopener" role="button">CHATGPT.AI !</a>
+<a class="btn-white" href="https://claude.ai/new" target="_blank" rel="noopener" role="button">CLAUDE.AI! </a>
+<a class="btn-white" href="https://gemini.google.com/app" target="_blank" rel="noopener" role="button">GEMINI.AI!</a>
+<a class="btn-white" href="https://bolt.new/" target="_blank" rel="noopener" role="button">BOLT.AI!</a>
+<a class="btn-white" href="https://code.visualstudio.com/" target="_blank" rel="noopener" role="button">VS CODE!</a>
+<a class="btn-white" href="scame.html" target="_blank"> fishins!</a>
+<a class="btn-white" href="https://codemyui.com/" target="_blank" rel="noopener" role="button">FREE UI CODEs!</a>
+<a class="btn-white" href="https://gradienthunt.com/" target="_blank" rel="noopener" role="button">FREE GRADIENTs!</a>
+<a class="btn-white" href="https://animista.net/" target="_blank" rel="noopener" role="button">FREE ANIMATIONS!</a>
+<a class="btn-white" href="https://uiverse.io/" target="_blank" rel="noopener" role="button">FREE CSS CODES!</a>
+
+
+</div>
+<div class="center">
+<h2>ESSENTIAL THINGS TO LEARN!</h2>
+<div class="card-container">
+<div class="flip-card">
+  <div class="first-content">HTML</div>
+  <div class="second-content">HyperText Markup Language</div>
+</div>
+<div class="flip-card">
+  <div class="first-content">CSS</div>
+  <div class="second-content">Cascading Style Sheets</div>
+</div>
+<div class="flip-card">
+  <div class="first-content">JS</div>
+  <div class="second-content">JavaScript</div>
+</div>
+<div class="flip-card">
+  <div class="first-content">OTHER MISSION</div>
+  <div class="second-content">Make a simple game using HTML, CSS, and JavaScript</div>
+</div>
+<div class="flip-card">
+  <div class="first-content">OTHER MISSION</div>
+  <div class="second-content">LEARN JavaScript</div>
+</div>
+<div class="flip-card">
+  <div class="first-content">OTHER MISSION</div>
+  <div class="second-content">learn python</div>
+</div>
+</div>
+ <h2> FAVOURITE FOOTBALLER! </h2>
+
+<div class="card">
+  <div class="card__content">
+  </div>
+</div>
+<button onclick="window.print()">Print this page</button>
+
+
+ 
+</div>
+
+</body>
+</html>
